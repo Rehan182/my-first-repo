@@ -4,3 +4,4 @@ Learning git for Devops
 This repo demonstrates Git basics
 ## Installation
 Version from Branch A
+Version from Branch B
