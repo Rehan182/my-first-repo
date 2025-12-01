@@ -4,3 +4,6 @@ Original Text that will conflict
 
 ## CI/CD Strategy
 TO BE DECIDED BY TEAM
+
+## Development Strategy
+UNDECIDED
