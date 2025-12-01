@@ -6,4 +6,4 @@ Original Text that will conflict
 TO BE DECIDED BY TEAM
 
 ## Development Strategy
-UNDECIDED
+Deploy using Kubernetes
