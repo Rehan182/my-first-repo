@@ -1,4 +1,5 @@
 
+
 ## Team Collaboration
 Original Text that will conflict
 
@@ -6,4 +7,9 @@ Original Text that will conflict
 TO BE DECIDED BY TEAM
 
 ## Development Strategy
+<<<<<<< HEAD
+
 Deploy using Kubernetes
+=======
+Deploy using Docker Containers
+>>>>>>> branch-X
